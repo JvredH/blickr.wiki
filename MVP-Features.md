@@ -11,29 +11,29 @@ Blickr, an app where users can share amazing photos that they’ve taken around 
 
 ## 2. Hosting on Render
 
-# 3. Posts
+## 4. Photo Posts
 * Logged in Users can submit photos with a name, description, location 
 * Logged in users can edit their own photos
 * Logged in users can delete their own photos
 * All users can view other users’ posts
 
-## 3. Comments 
+## 5. Comments 
 * Logged in users can post comments on photos
 * Logged in users can edit their own comments
 * Logged in users can delete their own comments
 * All users can view the comments on a post
 
 # Future Features
-## 4. Albums 
+## 6. Albums 
 * Logged in users can add other users photos into an album/collection of photos of their own
 * Logged in users can remove photos from their album/collection
 
-## 5. Tags 
+## 7. Tags 
 * Logged in users can add tags to their photos as a way to categorize their photos
 * Logged in users can remove the tags they put on their photos
 
 # Bonus Features 
-## 6. Search
+## 8. Search
 * All users can search keywords to display photos related to their search
-## 7. AWS implementation
+## 9. AWS implementation
 * When submitting a photo, logged in users can upload image files of approved file extensions rather than just image url links.
